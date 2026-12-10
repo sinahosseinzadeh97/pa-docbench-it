@@ -1,0 +1,10 @@
+id: milanosport-det-223-2025
+fields:
+  numero_atto: "235 DEL 16/12/2025"
+  data: "16/12/2025"
+  oggetto_inizio: "Accordo Quadro per i Servizi applicativi in ottica Cloud"
+  cig: "A02590F330"
+  cup: "H47H25001840004"
+  repertorio: "223/2025"
+  # In the page footer, which is a JPEG image: only an extractor that OCRs embedded images can find it.
+  partita_iva_ente: "10809480154"

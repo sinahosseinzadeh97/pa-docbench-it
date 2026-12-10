@@ -1,0 +1,10 @@
+id: polimi-decreto-aff-dir
+fields:
+  oggetto_inizio: "AFFIDAMENTO DIRETTO ai sensi dell'art. 50 co. 1 lett. b)"
+  codice_lavoro: "COMUNEMILANO-1"
+  cup: "D44D25003860004"
+  cig: "BB016BB6D1"
+  importo: "172.956,47"
+  codice_progetto: "A825CONS02"
+  # In the digital-signature box, a form-field (widget) annotation, not page text.
+  codice_fiscale_ente: "80057930150"

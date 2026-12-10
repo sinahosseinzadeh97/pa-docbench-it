@@ -1,5 +1,161 @@
 [
   {
+    "doc": "ancona-ord-chikungunya-2024",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "protocollo_nota": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "protocollo_nota": true
+    }
+  },
+  {
+    "doc": "ancona-ord-chikungunya-2024",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "protocollo_nota": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "protocollo_nota": true
+    }
+  },
+  {
+    "doc": "ancona-ord-chikungunya-2024",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "protocollo_nota": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "protocollo_nota": true
+    }
+  },
+  {
+    "doc": "cinisello-gc-177-2025",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true
+    }
+  },
+  {
+    "doc": "cinisello-gc-177-2025",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true
+    }
+  },
+  {
+    "doc": "cinisello-gc-177-2025",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true
+    }
+  },
+  {
+    "doc": "firenze-dd-8056-2025",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "data_esecutivita": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "data_esecutivita": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true
+    }
+  },
+  {
+    "doc": "firenze-dd-8056-2025",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "data_esecutivita": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "data_esecutivita": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true
+    }
+  },
+  {
+    "doc": "firenze-dd-8056-2025",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "data_esecutivita": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "data_esecutivita": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true
+    }
+  },
+  {
     "doc": "firenze-pd-7371-2025-scan",
     "extractor": "docling",
     "found": {
@@ -93,6 +249,456 @@
       "data": true,
       "cig": true,
       "oggetto_inizio": true
+    }
+  },
+  {
+    "doc": "genova-pgc-37-2025",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "struttura": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "struttura": true
+    }
+  },
+  {
+    "doc": "genova-pgc-37-2025",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "struttura": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "struttura": true
+    }
+  },
+  {
+    "doc": "genova-pgc-37-2025",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "struttura": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "struttura": true
+    }
+  },
+  {
+    "doc": "milanosport-det-223-2025",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "cup": true,
+      "repertorio": true,
+      "partita_iva_ente": false
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "cup": true,
+      "repertorio": true,
+      "partita_iva_ente": false
+    }
+  },
+  {
+    "doc": "milanosport-det-223-2025",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "cup": true,
+      "repertorio": true,
+      "partita_iva_ente": false
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "cup": true,
+      "repertorio": true,
+      "partita_iva_ente": false
+    }
+  },
+  {
+    "doc": "milanosport-det-223-2025",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "cup": true,
+      "repertorio": true,
+      "partita_iva_ente": false
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "cup": true,
+      "repertorio": true,
+      "partita_iva_ente": false
+    }
+  },
+  {
+    "doc": "padova-avviso-bike",
+    "extractor": "docling",
+    "found": {
+      "oggetto_inizio": true,
+      "determina_approvazione": true,
+      "data_determina": true,
+      "pec": true
+    },
+    "found_ignoring_spaces": {
+      "oggetto_inizio": true,
+      "determina_approvazione": true,
+      "data_determina": true,
+      "pec": true
+    }
+  },
+  {
+    "doc": "padova-avviso-bike",
+    "extractor": "pdftotext",
+    "found": {
+      "oggetto_inizio": true,
+      "determina_approvazione": true,
+      "data_determina": true,
+      "pec": true
+    },
+    "found_ignoring_spaces": {
+      "oggetto_inizio": true,
+      "determina_approvazione": true,
+      "data_determina": true,
+      "pec": true
+    }
+  },
+  {
+    "doc": "padova-avviso-bike",
+    "extractor": "pypdfium2",
+    "found": {
+      "oggetto_inizio": true,
+      "determina_approvazione": true,
+      "data_determina": true,
+      "pec": true
+    },
+    "found_ignoring_spaces": {
+      "oggetto_inizio": true,
+      "determina_approvazione": true,
+      "data_determina": true,
+      "pec": true
+    }
+  },
+  {
+    "doc": "polimi-decreto-aff-dir",
+    "extractor": "docling",
+    "found": {
+      "oggetto_inizio": true,
+      "codice_lavoro": true,
+      "cup": true,
+      "cig": true,
+      "importo": true,
+      "codice_progetto": true,
+      "codice_fiscale_ente": false
+    },
+    "found_ignoring_spaces": {
+      "oggetto_inizio": true,
+      "codice_lavoro": true,
+      "cup": true,
+      "cig": true,
+      "importo": true,
+      "codice_progetto": true,
+      "codice_fiscale_ente": false
+    }
+  },
+  {
+    "doc": "polimi-decreto-aff-dir",
+    "extractor": "pdftotext",
+    "found": {
+      "oggetto_inizio": true,
+      "codice_lavoro": true,
+      "cup": true,
+      "cig": true,
+      "importo": true,
+      "codice_progetto": true,
+      "codice_fiscale_ente": true
+    },
+    "found_ignoring_spaces": {
+      "oggetto_inizio": true,
+      "codice_lavoro": true,
+      "cup": true,
+      "cig": true,
+      "importo": true,
+      "codice_progetto": true,
+      "codice_fiscale_ente": true
+    }
+  },
+  {
+    "doc": "polimi-decreto-aff-dir",
+    "extractor": "pypdfium2",
+    "found": {
+      "oggetto_inizio": true,
+      "codice_lavoro": true,
+      "cup": true,
+      "cig": true,
+      "importo": true,
+      "codice_progetto": true,
+      "codice_fiscale_ente": false
+    },
+    "found_ignoring_spaces": {
+      "oggetto_inizio": true,
+      "codice_lavoro": true,
+      "cup": true,
+      "cig": true,
+      "importo": true,
+      "codice_progetto": true,
+      "codice_fiscale_ente": false
+    }
+  },
+  {
+    "doc": "rimini-dlg-19-2025",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "totale_presenti": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "totale_presenti": true
+    }
+  },
+  {
+    "doc": "rimini-dlg-19-2025",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "totale_presenti": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "totale_presenti": true
+    }
+  },
+  {
+    "doc": "rimini-dlg-19-2025",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "totale_presenti": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "totale_presenti": true
+    }
+  },
+  {
+    "doc": "sassari-bando-pinqua",
+    "extractor": "docling",
+    "found": {
+      "oggetto_inizio": true,
+      "settore": true,
+      "programma": true,
+      "scadenza": true,
+      "pec": true
+    },
+    "found_ignoring_spaces": {
+      "oggetto_inizio": true,
+      "settore": true,
+      "programma": true,
+      "scadenza": true,
+      "pec": true
+    }
+  },
+  {
+    "doc": "sassari-bando-pinqua",
+    "extractor": "pdftotext",
+    "found": {
+      "oggetto_inizio": true,
+      "settore": true,
+      "programma": true,
+      "scadenza": true,
+      "pec": true
+    },
+    "found_ignoring_spaces": {
+      "oggetto_inizio": true,
+      "settore": true,
+      "programma": true,
+      "scadenza": true,
+      "pec": true
+    }
+  },
+  {
+    "doc": "sassari-bando-pinqua",
+    "extractor": "pypdfium2",
+    "found": {
+      "oggetto_inizio": true,
+      "settore": true,
+      "programma": true,
+      "scadenza": true,
+      "pec": true
+    },
+    "found_ignoring_spaces": {
+      "oggetto_inizio": true,
+      "settore": true,
+      "programma": true,
+      "scadenza": true,
+      "pec": true
+    }
+  },
+  {
+    "doc": "terni-del-144-2025",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "protocollo": true,
+      "data_protocollo": true,
+      "impronta_informatica": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "protocollo": true,
+      "data_protocollo": true,
+      "impronta_informatica": true
+    }
+  },
+  {
+    "doc": "terni-del-144-2025",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "protocollo": true,
+      "data_protocollo": true,
+      "impronta_informatica": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "protocollo": true,
+      "data_protocollo": true,
+      "impronta_informatica": true
+    }
+  },
+  {
+    "doc": "terni-del-144-2025",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "protocollo": true,
+      "data_protocollo": true,
+      "impronta_informatica": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "protocollo": true,
+      "data_protocollo": true,
+      "impronta_informatica": true
+    }
+  },
+  {
+    "doc": "torino-dd-4351-2025",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true,
+      "importo": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true,
+      "importo": true
+    }
+  },
+  {
+    "doc": "torino-dd-4351-2025",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true,
+      "importo": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true,
+      "importo": true
+    }
+  },
+  {
+    "doc": "torino-dd-4351-2025",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true,
+      "importo": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true,
+      "importo": true
     }
   },
   {
@@ -201,6 +807,54 @@
       "oggetto_inizio": true,
       "cig": true,
       "importo": true
+    }
+  },
+  {
+    "doc": "trieste-dg-22-2025",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "pubblicazione_albo": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "pubblicazione_albo": true
+    }
+  },
+  {
+    "doc": "trieste-dg-22-2025",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "pubblicazione_albo": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "pubblicazione_albo": true
+    }
+  },
+  {
+    "doc": "trieste-dg-22-2025",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "pubblicazione_albo": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "pubblicazione_albo": true
     }
   },
   {
@@ -369,6 +1023,120 @@
       "protocollo": true,
       "data_protocollo": true,
       "fascicolo_timbro": true
+    }
+  },
+  {
+    "doc": "verona-det-6817-2025",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true,
+      "fascicolo": true,
+      "partita_iva_ente": false
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true,
+      "fascicolo": true,
+      "partita_iva_ente": true
+    }
+  },
+  {
+    "doc": "verona-det-6817-2025",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true,
+      "fascicolo": true,
+      "partita_iva_ente": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true,
+      "fascicolo": true,
+      "partita_iva_ente": true
+    }
+  },
+  {
+    "doc": "verona-det-6817-2025",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true,
+      "fascicolo": true,
+      "partita_iva_ente": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cup": true,
+      "cig": true,
+      "fascicolo": true,
+      "partita_iva_ente": true
+    }
+  },
+  {
+    "doc": "vicenza-avviso-398068",
+    "extractor": "docling",
+    "found": {
+      "oggetto_inizio": true,
+      "dgr": true,
+      "protocollo": false,
+      "data_protocollo": false
+    },
+    "found_ignoring_spaces": {
+      "oggetto_inizio": true,
+      "dgr": true,
+      "protocollo": false,
+      "data_protocollo": false
+    }
+  },
+  {
+    "doc": "vicenza-avviso-398068",
+    "extractor": "pdftotext",
+    "found": {
+      "oggetto_inizio": true,
+      "dgr": true,
+      "protocollo": true,
+      "data_protocollo": true
+    },
+    "found_ignoring_spaces": {
+      "oggetto_inizio": true,
+      "dgr": true,
+      "protocollo": true,
+      "data_protocollo": true
+    }
+  },
+  {
+    "doc": "vicenza-avviso-398068",
+    "extractor": "pypdfium2",
+    "found": {
+      "oggetto_inizio": true,
+      "dgr": true,
+      "protocollo": true,
+      "data_protocollo": true
+    },
+    "found_ignoring_spaces": {
+      "oggetto_inizio": true,
+      "dgr": true,
+      "protocollo": true,
+      "data_protocollo": true
     }
   }
 ]

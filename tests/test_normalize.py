@@ -11,3 +11,7 @@ def test_newline_becomes_single_space():
 
 def test_uppercase_becomes_lowercase():
     assert normalize("AFFIDAMENTO Diretto") == "affidamento diretto"
+
+
+def test_en_and_em_dashes_become_plain_hyphens():
+    assert normalize("EDIFICI MONUMENTALI – ARENA — LOTTO") == "edifici monumentali - arena - lotto"

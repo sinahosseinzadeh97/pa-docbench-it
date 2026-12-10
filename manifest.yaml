@@ -22,6 +22,104 @@ documents:
     ente: "Comune di Verona"
     scansionato: false
 
+  - id: rimini-dlg-19-2025
+    url: "https://www.comune.rimini.it/sites/default/files/2025-02/dlg_00019_30-01-2025.pdf"
+    sha256: "48c4b9e1d1ff3e8051aec4e33ed4553bf2fa846b14b05072642628d88a6843be"
+    tipo: delibera
+    ente: "Comune di Rimini"
+    scansionato: false
+
+  - id: trieste-dg-22-2025
+    url: "https://amministrazionetrasparente.comune.trieste.it/wp-content/uploads/2025/02/DG_22_2025.pdf"
+    sha256: "4d0d0449dd58a31a6e2b2f204489dc82dd7312a2424b9dc38d9121e5eae1bcf8"
+    tipo: delibera
+    ente: "Comune di Trieste"
+    scansionato: false
+
+  - id: genova-pgc-37-2025
+    url: "https://www.comune.genova.it/sites/default/files/2025-10/PGC_37_2025%20VERS_X_PUBBLICAZIONE.pdf"
+    sha256: "759b70ca0e9afbb369b76a4a278ecafdb0f3736f3d381bfab6c9d528042be323"
+    tipo: delibera
+    ente: "Comune di Genova"
+    scansionato: false
+
+  - id: terni-del-144-2025
+    url: "https://www.comune.terni.it/system/files/documenti/Del_144_08_05_25_VarBilancio.pdf"
+    sha256: "dcd572e633d68d703e0de7242764f7d73ebfa0f8a55f9f03bcde609a8960258e"
+    tipo: delibera
+    ente: "Comune di Terni"
+    scansionato: false
+
+  - id: cinisello-gc-177-2025
+    url: "https://www.comune.cinisello-balsamo.mi.it/IMG/pdf/gc_2025_177.pdf"
+    sha256: "fdbe8393b146a0eacd72fd2d0c9b059d4296e0b6edd302b6d45d3fda495157aa"
+    tipo: delibera
+    ente: "Comune di Cinisello Balsamo"
+    scansionato: false
+
+  - id: torino-dd-4351-2025
+    url: "https://bandi.comune.torino.it/sites/default/files/allegati/bandi/2025/2843/DD_2025_4351.pdf"
+    sha256: "80de3b22727453f30ef61a803d4b558ccebed1e07788c1afc6c13b9bf00c2abb"
+    tipo: determina
+    ente: "Comune di Torino"
+    scansionato: false
+
+  - id: firenze-dd-8056-2025
+    url: "https://affidamenti.comune.fi.it/sites/affidamenti.comune.fi.it/files/profilo/aggiudicazione-definitiva/20251031/Determinazione_Dirigenziale_Completa-DD_2025_08056_07773.pdf"
+    sha256: "84b1eab7804d759592cb00283fd04045840c772f761aa6909ecf028e3ec55322"
+    tipo: determina
+    ente: "Comune di Firenze"
+    scansionato: false
+
+  - id: verona-det-6817-2025
+    url: "https://www.comune.verona.it/ocmultibinary/download/16973/378244/1/6e2339949e063c2d34e966a2d910e0b4.pdf/file/det_06817_30-12-2025.pdf"
+    sha256: "2c3f05d40c987965b22465811ea8d6fc5f51a4b7f45d9f6bcc77d9d506e5c211"
+    tipo: determina
+    ente: "Comune di Verona"
+    scansionato: false
+
+  - id: milanosport-det-223-2025
+    url: "https://www.milanosport.it/workspace/uploads/determina-a-contrarre-accordo-quadro-consip-sac3-rep-223_2025.pdf"
+    sha256: "7c91d40c051ededb8d2eb42f4ed5375b50359a4a9aa62831353315c86278a8d4"
+    tipo: determina
+    ente: "Milanosport S.p.A."
+    scansionato: false
+
+  - id: polimi-decreto-aff-dir
+    url: "https://www.polimi.it/fileadmin/user_upload/allegati_bandi/DEF_DECRETO_AGGIUDICAZIONE_SERVIZI_E_INCAR_lett_b__AFF_DIR_FIRMATO.pdf"
+    sha256: "6440fda9079cb180bb28ad5298845aeb020789be286f329b957b76ffc17acc3b"
+    tipo: decreto
+    ente: "Politecnico di Milano"
+    scansionato: false
+
+  - id: vicenza-avviso-398068
+    url: "https://servizi2.comune.vicenza.it/docalbo/398068-398070-avviso.stamped.pdf"
+    sha256: "4581ef5da6ec84ffd51d158a7b4321c24bd8a822df4af2048be884c9f2f5949f"
+    tipo: avviso
+    ente: "Comune di Vicenza"
+    scansionato: false
+
+  - id: padova-avviso-bike
+    url: "https://www.comune.padova.it/sites/default/files/2025-10/2025_10_08%20Avviso_Marchiatura_BIKE_FINALE_signed.pdf"
+    sha256: "c9e9dd3bf55183e7260296f54075809f451c896c3828532291cdd6a1a288a564"
+    tipo: avviso
+    ente: "Comune di Padova"
+    scansionato: false
+
+  - id: sassari-bando-pinqua
+    url: "https://www.comune.sassari.it/.galleries/doc-documenti/bando_gestore_sociale_pinqua.pdf"
+    sha256: "d9c3fd5add740750b78e44687b35906259f81d4c7e24387bc562c88a7b8cf204"
+    tipo: bando
+    ente: "Comune di Sassari"
+    scansionato: false
+
+  - id: ancona-ord-chikungunya-2024
+    url: "https://comuneancona.it/wp-content/uploads/2024/08/Chickungunya-ordinanza-Sindacale-13.8.2024.pdf"
+    sha256: "005bdfb6c68facffd5964b0ad68f08123b2d002da67766e99ff15566ad273efe"
+    tipo: ordinanza
+    ente: "Comune di Ancona"
+    scansionato: false
+
   # Simulated scans: built locally from the documents above (see src/pa_docbench/scan.py),
   # so the same ground truth can be scored once born-digital and once as a scan.
   - id: firenze-pd-7371-2025-scan
