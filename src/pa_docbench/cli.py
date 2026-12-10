@@ -8,6 +8,7 @@ from pa_docbench.bench import run_benchmark
 from pa_docbench.extractors import EXTRACTORS
 from pa_docbench.fetch import ensure_pdf
 from pa_docbench.report import to_markdown
+from pa_docbench.scan import ensure_scan
 
 MANIFEST = Path("manifest.yaml")
 GROUND_TRUTH_DIR = Path("ground_truth")
@@ -25,7 +26,7 @@ def main(argv: list[str] | None = None) -> None:
 
     if args.command == "fetch":
         for doc in yaml.safe_load(MANIFEST.read_text(encoding="utf-8"))["documents"]:
-            print(ensure_pdf(doc, PDF_DIR))
+            print(ensure_scan(doc, PDF_DIR) if "derived_from" in doc else ensure_pdf(doc, PDF_DIR))
         return
 
     names = args.extractor or sorted(EXTRACTORS)

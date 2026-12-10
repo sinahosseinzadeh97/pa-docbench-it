@@ -21,3 +21,17 @@ documents:
     tipo: determina
     ente: "Comune di Verona"
     scansionato: false
+
+  # Simulated scans: built locally from the documents above (see src/pa_docbench/scan.py),
+  # so the same ground truth can be scored once born-digital and once as a scan.
+  - id: firenze-pd-7371-2025-scan
+    derived_from: firenze-pd-7371-2025
+    scansionato: simulato
+
+  - id: torino-dd-6650-2025-scan
+    derived_from: torino-dd-6650-2025
+    scansionato: simulato
+
+  - id: verona-det-252-2025-scan
+    derived_from: verona-det-252-2025
+    scansionato: simulato

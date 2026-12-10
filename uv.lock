@@ -1426,6 +1426,7 @@ name = "pa-docbench"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
+    { name = "pillow" },
     { name = "pypdfium2" },
     { name = "pyyaml" },
 ]
@@ -1443,6 +1444,7 @@ dev = [
 [package.metadata]
 requires-dist = [
     { name = "docling", marker = "extra == 'docling'", specifier = ">=2.158.0" },
+    { name = "pillow", specifier = ">=13.0.0" },
     { name = "pypdfium2", specifier = ">=5.15.2" },
     { name = "pyyaml", specifier = ">=6.0.4" },
 ]

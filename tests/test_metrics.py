@@ -1,4 +1,4 @@
-from pa_docbench.metrics import field_found
+from pa_docbench.metrics import field_found, field_found_ignoring_spaces
 
 
 def test_short_number_is_not_found_inside_a_longer_number():
@@ -23,3 +23,16 @@ def test_match_ignores_case_line_breaks_and_apostrophes():
 
 def test_value_with_accented_letter_is_found():
     assert field_found("PARCO POLISPORTIVO DELLA SPIANÀ FINANZIATI", "DELLA SPIANÀ")
+
+
+def test_ignoring_spaces_accepts_a_value_glued_to_its_label_by_ocr():
+    assert field_found_ignoring_spaces("CUPI35B22000160006- CIG", "I35B22000160006")
+    assert not field_found("CUPI35B22000160006- CIG", "I35B22000160006")
+
+
+def test_ignoring_spaces_accepts_spaces_lost_inside_the_value():
+    assert field_found_ignoring_spaces("DETERMINA 252DEL21/01/2025", "252 del 21/01/2025")
+
+
+def test_ignoring_spaces_still_rejects_wrong_characters():
+    assert not field_found_ignoring_spaces("CUP I35B22000160O06", "I35B22000160006")

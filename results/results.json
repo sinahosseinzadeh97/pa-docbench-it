@@ -1,8 +1,62 @@
 [
   {
+    "doc": "firenze-pd-7371-2025-scan",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "cig": true,
+      "oggetto_inizio": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "cig": true,
+      "oggetto_inizio": true
+    }
+  },
+  {
+    "doc": "firenze-pd-7371-2025-scan",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": false,
+      "data": false,
+      "cig": false,
+      "oggetto_inizio": false
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": false,
+      "data": false,
+      "cig": false,
+      "oggetto_inizio": false
+    }
+  },
+  {
+    "doc": "firenze-pd-7371-2025-scan",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": false,
+      "data": false,
+      "cig": false,
+      "oggetto_inizio": false
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": false,
+      "data": false,
+      "cig": false,
+      "oggetto_inizio": false
+    }
+  },
+  {
     "doc": "firenze-pd-7371-2025",
     "extractor": "docling",
     "found": {
+      "numero_atto": true,
+      "data": true,
+      "cig": true,
+      "oggetto_inizio": true
+    },
+    "found_ignoring_spaces": {
       "numero_atto": true,
       "data": true,
       "cig": true,
@@ -17,6 +71,12 @@
       "data": true,
       "cig": true,
       "oggetto_inizio": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "cig": true,
+      "oggetto_inizio": true
     }
   },
   {
@@ -27,12 +87,79 @@
       "data": true,
       "cig": true,
       "oggetto_inizio": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "cig": true,
+      "oggetto_inizio": true
+    }
+  },
+  {
+    "doc": "torino-dd-6650-2025-scan",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "importo": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "importo": true
+    }
+  },
+  {
+    "doc": "torino-dd-6650-2025-scan",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": false,
+      "data": false,
+      "oggetto_inizio": false,
+      "cig": false,
+      "importo": false
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": false,
+      "data": false,
+      "oggetto_inizio": false,
+      "cig": false,
+      "importo": false
+    }
+  },
+  {
+    "doc": "torino-dd-6650-2025-scan",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": false,
+      "data": false,
+      "oggetto_inizio": false,
+      "cig": false,
+      "importo": false
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": false,
+      "data": false,
+      "oggetto_inizio": false,
+      "cig": false,
+      "importo": false
     }
   },
   {
     "doc": "torino-dd-6650-2025",
     "extractor": "docling",
     "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "importo": true
+    },
+    "found_ignoring_spaces": {
       "numero_atto": true,
       "data": true,
       "oggetto_inizio": true,
@@ -49,6 +176,13 @@
       "oggetto_inizio": true,
       "cig": true,
       "importo": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "importo": true
     }
   },
   {
@@ -60,12 +194,115 @@
       "oggetto_inizio": true,
       "cig": true,
       "importo": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "importo": true
+    }
+  },
+  {
+    "doc": "verona-det-252-2025-scan",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": false,
+      "data": false,
+      "oggetto_inizio": true,
+      "cig": true,
+      "cup": false,
+      "importo": true,
+      "fascicolo": false,
+      "protocollo": false,
+      "data_protocollo": false,
+      "fascicolo_timbro": false
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "cup": true,
+      "importo": true,
+      "fascicolo": true,
+      "protocollo": false,
+      "data_protocollo": false,
+      "fascicolo_timbro": false
+    }
+  },
+  {
+    "doc": "verona-det-252-2025-scan",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": false,
+      "data": false,
+      "oggetto_inizio": false,
+      "cig": false,
+      "cup": false,
+      "importo": false,
+      "fascicolo": false,
+      "protocollo": false,
+      "data_protocollo": false,
+      "fascicolo_timbro": false
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": false,
+      "data": false,
+      "oggetto_inizio": false,
+      "cig": false,
+      "cup": false,
+      "importo": false,
+      "fascicolo": false,
+      "protocollo": false,
+      "data_protocollo": false,
+      "fascicolo_timbro": false
+    }
+  },
+  {
+    "doc": "verona-det-252-2025-scan",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": false,
+      "data": false,
+      "oggetto_inizio": false,
+      "cig": false,
+      "cup": false,
+      "importo": false,
+      "fascicolo": false,
+      "protocollo": false,
+      "data_protocollo": false,
+      "fascicolo_timbro": false
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": false,
+      "data": false,
+      "oggetto_inizio": false,
+      "cig": false,
+      "cup": false,
+      "importo": false,
+      "fascicolo": false,
+      "protocollo": false,
+      "data_protocollo": false,
+      "fascicolo_timbro": false
     }
   },
   {
     "doc": "verona-det-252-2025",
     "extractor": "docling",
     "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "cup": true,
+      "importo": true,
+      "fascicolo": true,
+      "protocollo": false,
+      "data_protocollo": false,
+      "fascicolo_timbro": false
+    },
+    "found_ignoring_spaces": {
       "numero_atto": true,
       "data": true,
       "oggetto_inizio": true,
@@ -92,12 +329,36 @@
       "protocollo": true,
       "data_protocollo": true,
       "fascicolo_timbro": true
+    },
+    "found_ignoring_spaces": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "cup": true,
+      "importo": true,
+      "fascicolo": true,
+      "protocollo": true,
+      "data_protocollo": true,
+      "fascicolo_timbro": true
     }
   },
   {
     "doc": "verona-det-252-2025",
     "extractor": "pypdfium2",
     "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "cup": true,
+      "importo": true,
+      "fascicolo": true,
+      "protocollo": true,
+      "data_protocollo": true,
+      "fascicolo_timbro": true
+    },
+    "found_ignoring_spaces": {
       "numero_atto": true,
       "data": true,
       "oggetto_inizio": true,
