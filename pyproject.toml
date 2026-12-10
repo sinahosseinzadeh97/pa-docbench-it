@@ -3,10 +3,18 @@ name = "pa-docbench"
 version = "0.1.0"
 description = "Add your description here"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "pypdfium2>=5.15.2",
+    "pyyaml>=6.0.4",
+]
 
 [project.scripts]
-pa-docbench = "pa_docbench:main"
+pa-docbench = "pa_docbench.cli:main"
+
+[project.optional-dependencies]
+docling = [
+    "docling>=2.158.0",
+]
 
 [build-system]
 requires = ["uv_build>=0.13.9,<0.14.0"]

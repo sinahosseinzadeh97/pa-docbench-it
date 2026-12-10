@@ -1,0 +1,23 @@
+# Public acts of Italian public administrations. The PDFs are not stored in this repo:
+# `pa-docbench fetch` downloads them and refuses any file whose sha256 differs.
+documents:
+  - id: firenze-pd-7371-2025
+    url: "https://affidamenti.comune.fi.it/sites/affidamenti.comune.fi.it/files/profilo/determina-a-contrattare/20251121/Provvedimento%20Dirigenziale%20n.%207371%202025.pdf"
+    sha256: "b91c64cac397f7375f0abd3bf6ae710c5c8808f34db83e57e221fbac1e84320a"
+    tipo: determina
+    ente: "Comune di Firenze"
+    scansionato: false
+
+  - id: torino-dd-6650-2025
+    url: "https://bandi.comune.torino.it/sites/default/files/allegati/bandi/2025/3203/DeterminazioniDirigenziali_DD-6650-2025.pdf"
+    sha256: "9280dadc2e72164cfb09363d744c26a49b19bd28a6388f5741a85299db75da37"
+    tipo: determina
+    ente: "Comune di Torino"
+    scansionato: false
+
+  - id: verona-det-252-2025
+    url: "https://www.comune.verona.it/content/download/21588/501063/file/det_00252_21-01-2025.stamped.pdf"
+    sha256: "6015caeda4f4c422fcc7b3e906e1a55f7a4a8bcaa8e9b913de463cc3e5f399c0"
+    tipo: determina
+    ente: "Comune di Verona"
+    scansionato: false

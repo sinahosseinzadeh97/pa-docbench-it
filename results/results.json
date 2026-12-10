@@ -1,0 +1,113 @@
+[
+  {
+    "doc": "firenze-pd-7371-2025",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "cig": true,
+      "oggetto_inizio": true
+    }
+  },
+  {
+    "doc": "firenze-pd-7371-2025",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "cig": true,
+      "oggetto_inizio": true
+    }
+  },
+  {
+    "doc": "firenze-pd-7371-2025",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "cig": true,
+      "oggetto_inizio": true
+    }
+  },
+  {
+    "doc": "torino-dd-6650-2025",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "importo": true
+    }
+  },
+  {
+    "doc": "torino-dd-6650-2025",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "importo": true
+    }
+  },
+  {
+    "doc": "torino-dd-6650-2025",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "importo": true
+    }
+  },
+  {
+    "doc": "verona-det-252-2025",
+    "extractor": "docling",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "cup": true,
+      "importo": true,
+      "fascicolo": true,
+      "protocollo": false,
+      "data_protocollo": false,
+      "fascicolo_timbro": false
+    }
+  },
+  {
+    "doc": "verona-det-252-2025",
+    "extractor": "pdftotext",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "cup": true,
+      "importo": true,
+      "fascicolo": true,
+      "protocollo": true,
+      "data_protocollo": true,
+      "fascicolo_timbro": true
+    }
+  },
+  {
+    "doc": "verona-det-252-2025",
+    "extractor": "pypdfium2",
+    "found": {
+      "numero_atto": true,
+      "data": true,
+      "oggetto_inizio": true,
+      "cig": true,
+      "cup": true,
+      "importo": true,
+      "fascicolo": true,
+      "protocollo": true,
+      "data_protocollo": true,
+      "fascicolo_timbro": true
+    }
+  }
+]
