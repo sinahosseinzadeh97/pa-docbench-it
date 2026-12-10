@@ -1,8 +1,10 @@
 [project]
 name = "pa-docbench"
 version = "0.1.0"
-description = "Add your description here"
+description = "Benchmark of document-extraction tools on Italian public-administration acts"
 requires-python = ">=3.12"
+license = "MIT"
+license-files = ["LICENSE"]
 dependencies = [
     "pillow>=13.0.0",
     "pypdfium2>=5.15.2",
